@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">vast.ai</string>
+    <string name="offline">No connection / Sin conexión</string>
+    <string name="retry">Retry / Reintentar</string>
+    <string name="choose">Choose / Elegir</string>
+    <string name="press_again">Press again to exit</string>
+</resources>

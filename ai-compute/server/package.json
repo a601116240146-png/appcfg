@@ -1,0 +1,12 @@
+{
+  "name": "ai-compute-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI 算力 APP 后端（零依赖，Node.js >= 22.13）",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning test/run-tests.js"
+  }
+}
